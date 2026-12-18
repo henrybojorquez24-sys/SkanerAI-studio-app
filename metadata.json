@@ -1,0 +1,6 @@
+{
+  "name": "SkanerAI Browser",
+  "description": "Next-generation AI-powered web browser with SkanerSearch, WikiAI, smart tab management, E2EE cloud sync, and privacy shield.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
